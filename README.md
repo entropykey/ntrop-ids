@@ -55,7 +55,7 @@ sudo python3 main.py
 ## Logs
 
 ``` bash
-journalctl -u abyssids.service -f      # Service logs
+journalctl -u ids.service -f      # Service logs
 tail -f ntropids_alerts.log               # Alerts
 tail -f /var/log/ids.log               # Output
 tail -f /var/log/ids_error.log         # Errors
