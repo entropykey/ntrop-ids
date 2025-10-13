@@ -23,7 +23,7 @@ Supported distros: Ubuntu/Debian, RHEL/CentOS, Fedora, Arch Linux.
 
 ``` bash
 git clone <repo-url>
-cd abyss-ids
+cd ntrop-ids
 chmod +x setup.sh
 sudo ./setup.sh
 ```
