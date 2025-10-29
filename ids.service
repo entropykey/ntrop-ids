@@ -6,7 +6,7 @@ StartLimitIntervalSec=0
 
 [Service]
 Type=simple
-ExecStart=/usr/bin/python3 /home/aabhs/Ntrop-ids/main.py
+ExecStart=/usr/bin/python3 /home/ntrop/Ntrop-ids/main.py
 Restart=always
 RestartSec=10
 User=root
@@ -22,7 +22,7 @@ TimeoutStopSec=15
 # PrivateTmp=true
 # ProtectSystem=strict
 # ProtectHome=true
-# ReadWritePaths=/var/log /home/aabhs/Ntrop-ids/
+# ReadWritePaths=/var/log /home/ntrop/Ntrop-ids/
 
 # Environment variables
 Environment=PYTHONUNBUFFERED=1
